@@ -1,35 +1,33 @@
-<p align="center">
-  <a href="https://github.com/MinaMitang/FlappyMolly">
-    <img src="https://raw.githubusercontent.com/MinaMitang/FlappyMolly/main/images/Sakura/Sakura.png" width="88" alt="Sakura, an orange and cream pixel art fish from Flappy Molly">
-  </a>
+<h1 align="center">Hi 👋, I'm Roland Flor Borja</h1>
+<h3 align="center">👨‍💻 Web Developer</h3>
+
+<p align="left">
+  <img src="https://komarev.com/ghpvc/?username=MinaMitang&amp;label=Profile%20views&amp;color=0e75b6&amp;style=flat" alt="MinaMitang profile views" />
 </p>
 
-<h1 align="center">Hi, I’m Roland Flor Borja 👋</h1>
+- 🌱 I’m learning how to make **browser games** feel natural on touchscreens.
 
-<p align="center">I build web apps and browser games with JavaScript and TypeScript.</p>
+- 💬 Ask me about **web development with React and Next.js**.
 
-I like building things that remember where you left off, whether you’re trying to beat your high score or halfway through a request for a custom crochet piece.
+- 📫 Reach me at [contact.rolandflorborja@gmail.com](mailto:contact.rolandflorborja@gmail.com)
 
-## Selected projects
+<h3 align="left">Connect with me</h3>
+<p align="left">
+  <a href="https://www.linkedin.com/in/roland-flor-borja-7605bb442/"><img src="https://skillicons.dev/icons?i=linkedin" alt="Roland Flor Borja on LinkedIn" width="32" height="32" /></a>
+</p>
 
-### [Flappy Molly](https://github.com/MinaMitang/FlappyMolly)
+<h3 align="left">Languages and Tools</h3>
+<p align="left">
+  <img src="https://skillicons.dev/icons?i=html" alt="HTML5" title="HTML5" width="40" height="40" />
+  <img src="https://skillicons.dev/icons?i=css" alt="CSS3" title="CSS3" width="40" height="40" />
+  <img src="https://skillicons.dev/icons?i=js" alt="JavaScript" title="JavaScript" width="40" height="40" />
+  <img src="https://skillicons.dev/icons?i=ts" alt="TypeScript" title="TypeScript" width="40" height="40" />
+  <img src="https://skillicons.dev/icons?i=react" alt="React" title="React" width="40" height="40" />
+  <img src="https://skillicons.dev/icons?i=nextjs" alt="Next.js" title="Next.js" width="40" height="40" />
+  <img src="https://skillicons.dev/icons?i=nodejs" alt="Node.js" title="Node.js" width="40" height="40" />
+  <img src="https://skillicons.dev/icons?i=supabase" alt="Supabase" title="Supabase" width="40" height="40" />
+  <img src="https://skillicons.dev/icons?i=git" alt="Git" title="Git" width="40" height="40" />
+  <img src="https://skillicons.dev/icons?i=github" alt="GitHub" title="GitHub" width="40" height="40" />
+  <img src="https://skillicons.dev/icons?i=vercel" alt="Vercel" title="Vercel" width="40" height="40" />
+</p>
 
-The fish above my name is Sakura, one of nine mollies you can play as. Tap, click, or press **Space** to swim through gaps in the nets. Your browser remembers your fish and your best score.
-
-`JavaScript` `HTML Canvas` `CSS`
-
-### [Kraftllie](https://github.com/MinaMitang/kraftllie-website)
-
-I built a gallery for handmade crochet gifts. Pick a keychain, flower, or charm and start a custom request. You can keep browsing without losing your notes, then copy the request into a message on Instagram or Facebook.
-
-`Next.js` `React` `TypeScript` `Supabase`
-
-### [Pamasko Wheel](https://github.com/MinaMitang/roulette-wheel)
-
-Add names, numbers, or words and spin the wheel to pick a winner. **Fair Spin** gives every entry an equal chance. In Pamasko mode, you choose which entries can win.
-
-`Next.js` `React` `TypeScript` · [Try the wheel ↗](https://wheel-to-win.vercel.app/)
-
----
-
-**More game projects** · [Solo Blackjack](https://github.com/MinaMitang/Solo-Blackjack-Game) · [Rock Paper Scissors](
