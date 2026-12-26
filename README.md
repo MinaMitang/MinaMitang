@@ -1,10 +1,6 @@
 <h1 align="center">Hi 👋, I'm Roland Flor Borja</h1>
 <h3 align="center">👨‍💻 Web Developer</h3>
 
-<p align="left">
-  <img src="https://komarev.com/ghpvc/?username=MinaMitang&amp;label=Profile%20views&amp;color=0e75b6&amp;style=flat" alt="MinaMitang profile views" />
-</p>
-
 - 🌱 I’m learning how to make **browser games** feel natural on touchscreens.
 
 - 💬 Ask me about **web development with React and Next.js**.
